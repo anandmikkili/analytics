@@ -7,7 +7,7 @@
 
 pkgLoad <- function(package) {
     if (!require(package, character.only = TRUE)) {
-        install.packages(package, dep=TRUE, repos = "http://cran.csie.ntu.edu.tw/")
+        install.packages(package, dep=TRUE, repos = config$cran_repo)
         if(!require(package, character.only = TRUE)) stop("Package not found")
     }
     library(package, character.only=TRUE)

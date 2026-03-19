@@ -1,29 +1,9 @@
-library(shiny)
-library(shinydashboard)
-library(data.table)
-library(sqldf)
-library(plotly)
-library(xlsx)
+source("global.R")
 library(C50)
-options(scipen=999)
-setwd("D:\\D\\Rscript\\Reporting_GUI\\R\\")
-source("D:\\D\\Rscript\\Reporting_GUI\\R\\TrainRelatedDetails.R")
-source("D:\\D\\Rscript\\Reporting_GUI\\R\\testRelatedDetails.R")
-source("D:\\D\\Rscript\\Reporting_GUI\\R\\ReportingExcel.R")
-source("D:\\D\\Rscript\\Reporting_GUI\\R\\PkgLoader.R")
-source("D:\\D\\Rscript\\Reporting_GUI\\R\\GetDatasetList.R")
-source("D:\\D\\Rscript\\Reporting_GUI\\R\\GetColumnsType.R")
-source("D:\\D\\Rscript\\Reporting_GUI\\R\\DataSummary.R")
-source("D:\\D\\Rscript\\Reporting_GUI\\R\\Preprocess.R")
-source("D:\\D\\Rscript\\Reporting_GUI\\R\\StatisticsTest.R")
-source("D:\\D\\Rscript\\Reporting_GUI\\R\\global.R")
-source("D:\\D\\Rscript\\Reporting_GUI\\R\\Clustering.R")
-source("D:\\D\\Rscript\\Reporting_GUI\\R\\Classification.R")
-source("D:\\D\\Rscript\\Reporting_GUI\\R\\Visualize.R")
+
 shinyServer(function(input, output){
-  fileinput <- fread("D:\\D\\Rscript\\Reporting_GUI\\Data\\FULL_REQ.txt")
-  treeinput <- fread("D:\\D\\Rscript\\Reporting_GUI\\Data\\Train_Sample.csv")
-  treeinput$Churn_Status<-as.factor(treeinput$Churn_Status)
+  fileinput <- cm_load_main_data()
+  treeinput <- cm_load_tree_data()
   
   
   #TrainDataCall
