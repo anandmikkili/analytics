@@ -1,0 +1,8 @@
+Subject: Daily reminder for {{ date }}
+
+Hi {{ name }},
+
+Quick reminder: take a moment today to drink water, stretch, and check in
+with someone you care about.
+
+— The Daily Greeter

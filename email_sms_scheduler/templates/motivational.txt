@@ -1,0 +1,8 @@
+Subject: A little nudge for your {{ weekday }}
+
+Hey {{ name }},
+
+Small steps every day add up to big changes. Pick one thing today and
+do it well. You've got this.
+
+— The Daily Greeter

@@ -1,0 +1,8 @@
+Subject: Good morning, {{ name }}!
+
+Hi {{ name }},
+
+Wishing you a wonderful {{ weekday }}. Hope today brings you focus, energy,
+and a little bit of joy.
+
+— The Daily Greeter
